@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 116" width="840" height="116" role="img" aria-label="700+ commits and 430+ merged pull requests">
-<path d="M0 1H840" stroke="#d1d9e0"/><path d="M0 1H48" stroke="#bc4c00" stroke-width="2"/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><text x="0" y="58" font-size="40" font-weight="600" letter-spacing="-.8" fill="#1f2328">700+</text><text x="1" y="88" font-size="19" fill="#59636e">commits</text><text x="280" y="58" font-size="40" font-weight="600" letter-spacing="-.8" fill="#1f2328">430+</text><text x="281" y="88" font-size="19" fill="#59636e">merged pull requests</text><text x="840" y="88" font-size="16" text-anchor="end" fill="#59636e">GitHub + GitLab</text></g>
-</svg>

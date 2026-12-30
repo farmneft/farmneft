@@ -21,8 +21,8 @@ I find it and fix it, whether it hides in the architecture, the model or the bus
 **Working with** Rust, Python, C++, PyTorch, scikit-learn, FastAPI, PostgreSQL and Docker. Wheels are used as supplied, not reinvented.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Commits and merged pull requests, GitHub and GitLab combined" src="assets/stats-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Contributions over the last year, GitHub and GitLab combined" src="assets/activity-light.svg" width="100%">
 </picture>
 
 **Something broken?** [Write to me on Telegram](https://t.me/farmneft). "It works on my machine" is a perfectly good opening line.
